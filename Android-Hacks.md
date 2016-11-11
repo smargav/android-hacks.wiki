@@ -16,6 +16,12 @@ Enter these commands from `adb shell`
 * Disable: `settings put global policy_control ""` [double quotes for empty string]
 
 
+#### Disable System UI - Status Bar / Navigation Bar
+
+* Disable: service call activity 42 s16 com.android.systemui
+* Enable: am startservice -n com.android.systemui/.SystemUIService
+
+
 
 
 ####Screen lock timeout [root]
