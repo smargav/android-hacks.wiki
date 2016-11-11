@@ -2,10 +2,10 @@ Presenting some of the hacks found by me by looking into Android source code.
 Disclaimer: Please note, I am not responsible for any damage to your device. It's a free open code, you are free to try. 
 
 
-####Permanently disable 'Recents' in Android - 4.x and above [root]
+####Permanently disable 'Recents' and Status bar in Android - 4.x and above [root]
 Enter these commands from `adb shell`
-* Disable Recents: `settings put global device_provisioned 0`
-* Enable Recents: `settings put global device_provisioned 1`
+* Disable Recents/Status bar: `settings put global device_provisioned 0`
+* Enable Recents/bar: `settings put global device_provisioned 1`
 
 
 
