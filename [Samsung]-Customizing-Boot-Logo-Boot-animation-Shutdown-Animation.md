@@ -10,7 +10,7 @@ In order to customize Boot logo, which is also known as Manufacturer logo or Bra
 * tar xf stock.bin
 ....Make changes and push the directory to the /sdcard/. 
 
-* tar cf - `ls | sort -t.` > ../logo.bin
+* tar cf - `ls | sort -t.` > ../logo.bin [note: backticks are overridden by wiki]
 * mount -o remount,rw /system
 * dd if=/sdcard/logo.bin of=/dev/block/platform/13540000.dwmmc0/by-name/PARAM bs=4096
 
